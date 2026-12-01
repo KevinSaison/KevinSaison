@@ -75,9 +75,18 @@ My current engineering interests include:
 
 ## GitHub activity
 
-[![Kevin's GitHub statistics](https://github-readme-stats.vercel.app/api?username=KevinSaison&show_icons=true&hide_border=true&theme=github_dark&rank_icon=github)](https://github.com/KevinSaison)
-
-[![Most used programming languages](https://github-readme-stats.vercel.app/api/top-langs/?username=KevinSaison&layout=compact&hide_border=true&theme=github_dark)](https://github.com/KevinSaison)
+<p align="center">
+  <img
+    src="./profile/stats.svg"
+    alt="Kevin's GitHub statistics"
+    height="180"
+  />
+  <img
+    src="./profile/top-langs.svg"
+    alt="Most used programming languages"
+    height="180"
+  />
+</p>
 
 ![GitHub contribution streak](https://streak-stats.demolab.com?user=KevinSaison&theme=github-dark-blue&hide_border=true)
 
