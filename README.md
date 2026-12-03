@@ -75,12 +75,14 @@ My current engineering interests include:
 
 ## GitHub activity
 
-<p align="center">
+<p>
   <img
     src="./profile/stats.svg"
     alt="Kevin's GitHub statistics"
     height="180"
   />
+</p>
+<p>
   <img
     src="./profile/top-langs.svg"
     alt="Most used programming languages"
